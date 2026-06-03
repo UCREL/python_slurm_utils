@@ -3,8 +3,17 @@ __pycache__/
 *.py[codz]
 *$py.class
 
+# Virtual Environments
+venv/
+env/
+
 # Mac Internals
 .DS_Store
 
 # Test Data
 data/
+out/
+log/
+
+# Cached Data
+.cache/
